@@ -88,7 +88,8 @@
   summary{cursor:pointer;font-weight:600;font-size:15px}
   details p{margin:10px 0 0;font-size:14.5px;color:var(--muted)}
 
-  table{border-collapse:collapse;width:100%;font-size:14px;margin:18px 0}
+  .tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0}
+  table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px}
   th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
   th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
   td:first-child{white-space:nowrap;font-family:"Times New Roman",Georgia,serif;font-size:17px}
@@ -426,6 +427,7 @@
 
 <!-- ============================================================= 8 -->
 <h2><span class="num">8</span>The five numbers</h2>
+<div class="tscroll">
 <table>
   <thead><tr><th>entry</th><th>name</th><th>what it means</th><th>units</th><th>typical value</th></tr></thead>
   <tbody>
@@ -436,6 +438,7 @@
     <tr><td style="color:#aab0ba">0, 0, 0, 1</td><td>structure</td><td>not parameters. They make <span class="m up"><b>K</b></span> upper triangular, which is what lets <span class="m up"><b>K</b></span> and the rotation <span class="m up"><b>R</b></span> be pulled apart by an RQ decomposition of the 3×4 camera matrix.</td><td>—</td><td>fixed</td></tr>
   </tbody>
 </table>
+</div>
 
 <div class="callout">
   <b>Three things to carry out of this.</b>
